@@ -32,7 +32,10 @@ jobs:
         run: npm ci
 
       - name: Build app
-        run: npm run build
+        run: |
+          mkdir -p public/images
+          cp -r images/* public/images/
+          npm run build
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
