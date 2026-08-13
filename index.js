@@ -88,7 +88,7 @@ function handleReplySubmit(replyId){
 
     targetTweetObj.replies.push({
         handle: `@Scrimba`,
-        profilePic: `images/scrimbalogo.png`,
+        profilePic: new URL('./images/scrimbalogo.png', import.meta.url).href,
         tweetText: replyText,
     })
 
@@ -113,7 +113,7 @@ function handleTweetBtnClick(){
     if(tweetInput.value.trim()){
         tweetsData.unshift({
             handle: `@Scrimba`,
-            profilePic: `images/scrimbalogo.png`,
+            profilePic: new URL('./images/scrimbalogo.png', import.meta.url).href,
             likes: 0,
             retweets: 0,
             tweetText: tweetInput.value.trim(),
